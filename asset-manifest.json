@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/brand-mention-tracker/static/css/main.d7ac060e.css",
+    "main.js": "/brand-mention-tracker/static/js/main.1722a73b.js",
+    "static/js/488.a1b815f2.chunk.js": "/brand-mention-tracker/static/js/488.a1b815f2.chunk.js",
+    "index.html": "/brand-mention-tracker/index.html",
+    "main.d7ac060e.css.map": "/brand-mention-tracker/static/css/main.d7ac060e.css.map",
+    "main.1722a73b.js.map": "/brand-mention-tracker/static/js/main.1722a73b.js.map",
+    "488.a1b815f2.chunk.js.map": "/brand-mention-tracker/static/js/488.a1b815f2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d7ac060e.css",
+    "static/js/main.1722a73b.js"
+  ]
+}
